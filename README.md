@@ -1,3 +1,4 @@
+
 # Hey, I'm João Sanches.
 
 **Backend Developer · Brazil**
@@ -10,7 +11,7 @@ and software architecture.
 
 ## Tech Stack
 
-![Tech Stack](https://go-skill-icons.vercel.app/api/icons?i=python,django,fastapi,postgresql,redis,celery,docker,linux,git)
+[![Tech Stack](https://skillicons.dev/icons?i=python,django,fastapi,postgres,redis,docker,linux,aws,git)](https://skillicons.dev)
 
 ## Engineering Interests
 
