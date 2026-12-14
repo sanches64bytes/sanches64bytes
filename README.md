@@ -10,7 +10,7 @@ and software architecture.
 
 ## Tech Stack
 
-[![Tech Stack](https://skillicons.dev/icons?i=python,django,fastapi,postgres,redis,celery,docker,linux,git)](https://skillicons.dev)
+![Tech Stack](https://go-skill-icons.vercel.app/api/icons?i=python,django,fastapi,postgresql,redis,celery,docker,linux,git)
 
 ## Engineering Interests
 
